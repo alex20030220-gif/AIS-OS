@@ -45,3 +45,13 @@ Keep it terse. Future-you will thank present-you for capturing the *why*, not ju
 **Decision:** Adapt Herk-2's grill-me skill for the student kit and ship matching Claude/Codex packages. Save every answer to brainstorms/, preserve resumable Q&A history, and update canonical context only with confirmed facts during requested context-building sessions.
 
 **Why:** Onboarding is an initial snapshot. Ongoing interviews capture changing priorities, decisions, and preferences while keeping tentative ideas distinct from current business facts.
+
+## 2026-12-18 - Obsidian is canonical; workstation scaffold
+
+**Decision:** The Obsidian vault is the source of truth for context and knowledge. This repo holds the machine layer: skills, scripts, the operating manuals, and a thin `workstations/` router (comms, investing, career). Workstations link to vault paths instead of copying them.
+
+**Why:** One canonical source avoids drift between the vault, Notion, Drive, and the repo. The workstation pattern gives routing by area without pre-building every folder.
+
+**Alternatives considered:** Repo as canonical (recommended in the analysis; rejected by owner). A `memory.md` hot cache (skipped: stale-cache risk and the vault already serves that role). Ten or more workstations on day one (skipped: add only when used 3+ times a month).
+
+**Owner:** Alex. Revisit after the first `/audit`. Open item: the vault path and the AIOS root location (inside the vault or separate) are not set yet.
