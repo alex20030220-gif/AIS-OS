@@ -28,6 +28,8 @@ Read `references/3ms-framework.md` once. It's how {{Your Name}} thinks about AI 
 - `brainstorms/` - Dated interview captures and resume points. Read relevant captures on demand; confirmed current context belongs in its canonical page.
 - `audits/` — dated audit reports and finding history; point-in-time evidence, not live business state
 - `archives/` — old stuff. Don't delete. Move here.
+- `workstations/` — one scoped area per folder (comms, investing, career). Root is the router: pick the workstation(s) a request needs, read their `CLAUDE.md`, and load only those. Workstations do not read each other unless `workstations/README.md` co-load map says so.
+- Canonical knowledge lives in the Obsidian vault. Link to it with `/link`. Do not copy changing facts into this repo.
 
 See `EXPANSIONS.md` for what to add as you grow.
 
